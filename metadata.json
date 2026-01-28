@@ -1,0 +1,7 @@
+{
+  "name": "Care Library / Care Creed Dashboard",
+  "description": "A high-performance command center for healthcare infrastructure development, featuring interactive phase tracking, medical system diagrams, and an integrated Gemini AI assistant for clinical documentation and compliance queries.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
